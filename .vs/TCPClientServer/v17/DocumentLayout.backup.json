@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TCPClientServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F44DACA-7E01-4483-A053-638A3BF7A4B6}|TCPClient\\TCPClient.csproj|d:\\tcpclientserver\\tcpclient\\tcpclient.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7F44DACA-7E01-4483-A053-638A3BF7A4B6}|TCPClient\\TCPClient.csproj|solutionrelative:tcpclient\\tcpclient.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-1234-567890ABCDEF}|TCPServer\\TCPServer.csproj|d:\\tcpclientserver\\tcpserver\\config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-1234-567890ABCDEF}|TCPServer\\TCPServer.csproj|solutionrelative:tcpserver\\config.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-1234-567890ABCDEF}|TCPServer\\TCPServer.csproj|d:\\tcpclientserver\\tcpserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-1234-567890ABCDEF}|TCPServer\\TCPServer.csproj|solutionrelative:tcpserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F44DACA-7E01-4483-A053-638A3BF7A4B6}|TCPClient\\TCPClient.csproj|d:\\tcpclientserver\\tcpclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F44DACA-7E01-4483-A053-638A3BF7A4B6}|TCPClient\\TCPClient.csproj|solutionrelative:tcpclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "config.json",
+              "DocumentMoniker": "D:\\TCPClientServer\\TCPServer\\config.json",
+              "RelativeDocumentMoniker": "TCPServer\\config.json",
+              "ToolTip": "D:\\TCPClientServer\\TCPServer\\config.json",
+              "RelativeToolTip": "TCPServer\\config.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-11T12:26:25.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TCPClientServer\\TCPClient\\Program.cs",
+              "RelativeDocumentMoniker": "TCPClient\\Program.cs",
+              "ToolTip": "D:\\TCPClientServer\\TCPClient\\Program.cs",
+              "RelativeToolTip": "TCPClient\\Program.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T12:23:03.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TCPClient.csproj",
+              "DocumentMoniker": "D:\\TCPClientServer\\TCPClient\\TCPClient.csproj",
+              "RelativeDocumentMoniker": "TCPClient\\TCPClient.csproj",
+              "ToolTip": "D:\\TCPClientServer\\TCPClient\\TCPClient.csproj",
+              "RelativeToolTip": "TCPClient\\TCPClient.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-11T12:18:26.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TCPClientServer\\TCPServer\\Program.cs",
+              "RelativeDocumentMoniker": "TCPServer\\Program.cs",
+              "ToolTip": "D:\\TCPClientServer\\TCPServer\\Program.cs",
+              "RelativeToolTip": "TCPServer\\Program.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAMwFMAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T12:17:00.183Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
